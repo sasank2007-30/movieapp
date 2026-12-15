@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card" aria-labelledby="movie-heading">
+      <h1 id="movie-heading">Movie Search App</h1>
+      <p class="subtitle">Search movies by title using the OMDb public API.</p>
+      <form id="movie-form" class="search-form" novalidate>
+        <input
+          id="movie-input"
+          type="text"
+          placeholder="Enter movie title (e.g., Inception)"
+          aria-label="Movie title"
+        />
+        <button type="submit">Search Movies</button>
+      </form>
+      <p id="movie-status" class="status" role="status" aria-live="polite"></p>
+      <div id="movie-results" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
